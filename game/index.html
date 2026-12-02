@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Drift Loop — a top-down drift racer</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #05070f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #070a14; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+    color: #5b6b8c; font: 12px/1.4 system-ui, sans-serif; letter-spacing: .04em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Arrows / WASD to drive &middot; SPACE to drift &middot; P pause &middot; R restart &middot; click Start to race</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
